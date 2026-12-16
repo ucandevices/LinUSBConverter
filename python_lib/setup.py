@@ -13,7 +13,7 @@ setuptools.setup(
      description="Local Interconnect Network (LIN) support for python",
      long_description=long_description,
      long_description_content_type="text/markdown",
-     url="https://github.com/uCAN-LIN/LinUSBConverter",
+     url="https://github.com/ucandevices/LinUSBConverter",
      packages = ['ucanlintools'],
      package_data = { '': ['*.lark'] },
      license = 'MIT',
@@ -30,6 +30,6 @@ setuptools.setup(
      ],
      project_urls={
         "Documentation": "https://ucandevices.github.io/",
-        "Source Code": "https://github.com/uCAN-LIN/LinUSBConverter/tree/master/python_lib",
+        "Source Code": "https://github.com/ucandevices/LinUSBConverter/tree/master/python_lib",
      }
  )

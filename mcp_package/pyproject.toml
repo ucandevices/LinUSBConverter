@@ -25,7 +25,7 @@ dependencies = ["pyserial>=3.5", "lark>=1.1", "mcp>=2"]
 
 [project.urls]
 Homepage = "https://ucandevices.github.io/ulc.html"
-Source = "https://github.com/uCAN-LIN/LinUSBConverter"
+Source = "https://github.com/ucandevices/LinUSBConverter"
 
 [project.scripts]
 ucan-lin-mcp = "ucan_lin_mcp.mcp_server:main"

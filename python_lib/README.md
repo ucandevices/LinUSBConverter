@@ -369,4 +369,4 @@ uCCBViewer) keep working with timestamps on.
 ## More info
 
 - Hardware & docs: https://ucandevices.github.io
-- Source: https://github.com/uCAN-LIN/LinUSBConverter/tree/master/python_lib
+- Source: https://github.com/ucandevices/LinUSBConverter/tree/master/python_lib
