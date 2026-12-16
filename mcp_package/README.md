@@ -28,4 +28,4 @@ Tools: `device_info`, `monitor_bus` (per-id period, changing bits, change log),
 `detect_bus` (speed and checksum), `load_ldf`, `decode_frame`, `encode_frame`,
 and with `--allow-transmit` `send_frame`, `run_master`, `run_slave`.
 
-Hardware, firmware and docs: https://github.com/uCAN-LIN/LinUSBConverter
+Hardware, firmware and docs: https://github.com/ucandevices/LinUSBConverter

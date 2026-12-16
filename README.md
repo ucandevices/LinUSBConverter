@@ -3,7 +3,7 @@
 [![Buy on Tindie](https://img.shields.io/badge/Tindie-Buy_USB_LIN_Converter-fb5b1b?logo=tindie&logoColor=white)](https://www.tindie.com/products/lll7/usb-lin-converter/)
 [![Buy on Lectronz](https://img.shields.io/badge/Lectronz-Buy_in_EU-5468ff)](https://lectronz.com/products/usb-lin-converter)
 [![Product page](https://img.shields.io/badge/docs-ucandevices.github.io-1f6feb)](https://ucandevices.github.io/ulc.html)
-[![CI](https://github.com/uCAN-LIN/LinUSBConverter/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/uCAN-LIN/LinUSBConverter/actions/workflows/ci.yml)
+[![CI](https://github.com/ucandevices/LinUSBConverter/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/ucandevices/LinUSBConverter/actions/workflows/ci.yml)
 
 > **Open source USB ↔ LIN bus dongle. LIN 2.2A master, slave or monitor. SLCAN-compatible virtual COM port - works on Windows, Linux and macOS with no proprietary drivers.**
 
@@ -65,7 +65,7 @@ sudo ip link set slcan0 up
 candump -td slcan0
 ```
 
-Use `-l`, not `-o`: `-o` sends `O`, which is master mode and stays silent until a schedule is started. `-l` sends `L`, and from firmware 3.10 a converter in `L` mode without slave rows reports all bus traffic like the monitor ([issue #11](https://github.com/uCAN-LIN/LinUSBConverter/issues/11)). With older firmware send `C`, `S1` and `l` to the port yourself and start `slcand` without `-o`/`-l`/`-s`.
+Use `-l`, not `-o`: `-o` sends `O`, which is master mode and stays silent until a schedule is started. `-l` sends `L`, and from firmware 3.10 a converter in `L` mode without slave rows reports all bus traffic like the monitor ([issue #11](https://github.com/ucandevices/LinUSBConverter/issues/11)). With older firmware send `C`, `S1` and `l` to the port yourself and start `slcand` without `-o`/`-l`/`-s`.
 
 ### Python (pyserial) sniff snippet
 
