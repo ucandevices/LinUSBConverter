@@ -285,8 +285,8 @@ The uCanDevices USB LIN Converter (uLC) is a low-cost open source dongle that en
 **Does it support master and slave mode?**
 Yes - monitor (full reception plus single-frame transmission), master (up to 16 scheduled slots) and slave (up to 16 slots for slave simulation). Modes are selected with the `O`, `L` and `l` commands.
 
-**Is the LIN side optically isolated from the USB host?**
-Yes. The LIN transceiver is optically isolated from the PC side, protecting the host from automotive transients. The LIN side needs an external 4.5 - 28 V supply since USB only powers the MCU.
+**Is the LIN side isolated from the USB host?**
+Yes. A digital isolator separates the LIN transceiver from the PC side (galvanic isolation), which breaks ground loops between the vehicle and the PC. It is functional isolation for 12 / 24 V networks, not safety insulation. The LIN side needs an external 4.5 - 28 V supply since USB only powers the MCU.
 
 **Which LIN baud rates and LIN version are supported?**
 LIN 2.2A, with selectable 9600 and 19200 baud. LIN 2.2 and 2.2A only clarify LIN 2.1 (errata, bit sampling, wake-up wording), with no change to frames, so LIN 2.1 and 2.0 nodes work the same way. Classic and enhanced checksum are switchable with the `r31` / `r30` commands (firmware 3.3 and later). Custom frame timing is supported in master mode.
